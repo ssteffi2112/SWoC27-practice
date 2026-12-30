@@ -20,3 +20,21 @@ Goals:
 
 \- Create Pull Requests
 
+
+
+\## Git Learning Log
+
+
+
+\- Created my first repository.
+
+\- Practised creating branches.
+
+\- Learned how to commit and push changes.
+
+\- Created and merged my first Pull Request.
+
+\- Practised reverting a commit.
+
+\- Learned how to sync local and remote branches.
+
