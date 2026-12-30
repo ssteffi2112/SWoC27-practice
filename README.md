@@ -1,44 +1,28 @@
-\# SWoC 2027
-
-
+# SWoC 2027
 
 My Open Source Contribution Journey.
 
-
-
 GitHub: ssteffi2112
-
-
 
 Goals:
 
-\- Learn Git and GitHub
+- Learn Git and GitHub
+- Solve beginner-friendly issues
+- Make open-source contributions
+- Create Pull Requests
 
-\- Solve beginner-friendly issues
+## Git Learning Log
 
-\- Make open-source contributions
+- Created my first repository.
+- Practised creating branches.
+- Learned how to commit and push changes.
+- Created and merged my first Pull Request.
+- Practised reverting a commit.
+- Learned how to sync local and remote branches.
 
-\- Create Pull Requests
+## Merge Conflict Practice
 
-
-
-\## Git Learning Log
-
-
-
-\- Created my first repository.
-
-\- Practised creating branches.
-
-\- Learned how to commit and push changes.
-
-\- Created and merged my first Pull Request.
-
-\- Practised reverting a commit.
-
-\- Learned how to sync local and remote branches.
-
-
-
-Learning Git is interesting!
-
+- Learned how merge conflicts happen.
+- Practised resolving conflicts manually.
+- Learning Git is interesting!
+- Learning Git is fun!
