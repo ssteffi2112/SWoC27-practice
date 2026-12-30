@@ -38,3 +38,7 @@ Goals:
 
 \- Learned how to sync local and remote branches.
 
+
+
+Learning Git is fun!
+
