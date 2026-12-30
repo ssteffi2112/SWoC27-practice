@@ -20,7 +20,3 @@ Goals:
 
 \- Create Pull Requests
 
-
-
-My first Git branch practice!
-
